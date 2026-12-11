@@ -35,7 +35,7 @@ class ImageFixtures extends Fixture implements DependentFixtureInterface
                 'reference' => 'image_3',
             ],
             [
-                'path' => '2018_steve_dorian_Intiation_SI.pptx(1).jpg',
+                'path' => 'T04_S01.jpg',
                 'question' => 'question_4',
                 'reference' => 'image_4',
             ],
